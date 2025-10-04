@@ -1,0 +1,144 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+#main{
+    height: 100%;
+    width: 100%;
+}
+
+.page1{
+    height: 100%;
+    width: 100%;
+    background-color: #f8f9f8;
+    position: relative;
+}
+
+nav{
+    /* background-color: red; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2vw 3vw;
+}
+
+nav > h2{
+    text-transform: capitalize;
+    font-size: 2vw;
+}
+
+#nav-pt1{
+    /* background-color: pink; */
+    display: flex;
+    gap: 2vw;
+
+}
+
+#nav-pt1 a{
+    text-decoration: none;
+    text-transform: capitalize;
+    color: black;
+    font-weight: 900;
+    font-size: 1vw;
+}
+
+#nav-pt2{
+    /* background-color: burlywood; */
+    display: flex;
+    gap: 2vw;
+}
+
+#nav-pt2 a{
+    text-decoration: none;
+    color: black;
+    font-weight: 900;
+    font-size: 1vw;
+}
+
+h1{
+    font-size: 20vw;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 500;
+    margin-left: 2vw;
+    margin-top: -5vw;
+}
+
+#content{
+    height: 18vh;
+    width: 20vw;
+    /* background-color: yellow; */
+    margin-left: 2vw;
+    margin-top: 7vh;
+}
+
+#content h3{
+    margin-bottom: .6vw;
+    font-size: 1.5vw;
+}
+
+#content p{
+    margin-bottom: 1vw;
+    width: 80%;
+}
+
+.box1{
+    height: 32vh;
+    width: 11vw;
+    /* background-color: red; */
+    position: absolute;
+    top: 48%;
+    left: 45%;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.box2{
+    height: 30vh;
+    width: 11vw;
+    /* background-color: orangered; */
+    position: absolute;
+    top: 60%;
+    left: 55%;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.box3{
+    height: 35vh;
+    width: 13vw;
+    /* background-color: violet; */
+    position: absolute;
+    top: 44%;
+    left: 63%;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+img{
+    height: 100%;
+    width: 100%;
+}
+
+#bottom{
+    /* background-color: red; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2vw;
+    margin-top: 8vh;
+    text-transform: capitalize;
+}
+
+#bottom h2{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 2vw;
+    font-weight: 200;
+}
